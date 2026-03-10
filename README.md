@@ -101,4 +101,4 @@ She loved to play in the park near her house..."
 ## 👤 Author
 
 **Caglayan**  
-[LinkedIn]([https://www.linkedin.com/in/caglayan-dogan/]) • [GitHub]([https://github.com/CglynDogan])
+[LinkedIn](https://www.linkedin.com/in/caglayan-dogan/) • [GitHub](https://github.com/CglynDogan)
